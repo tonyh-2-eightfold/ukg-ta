@@ -1,0 +1,62 @@
+@import './styles/colors.css';
+@import './styles/typography.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  /* 50px corner radius for action buttons — exclude combobox (select triggers) so they use 6px like inputs */
+  button:not([role="combobox"]) {
+    border-radius: 50px !important;
+  }
+  /* Select triggers (Radix combobox) use 6px to match inputs */
+  button[role="combobox"] {
+    border-radius: 6px !important;
+  }
+  /* 6px corner radius for all inputs, selects, and textareas */
+  input:not([type="range"]),
+  select,
+  textarea {
+    border-radius: 6px !important;
+  }
+}
+
+@layer components {
+  .font-gilroy {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+  }
+  
+  /* Range slider styles */
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #0D6D9E;
+    border: 2px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  }
+  
+  input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #0D6D9E;
+    border: 2px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  }
+}

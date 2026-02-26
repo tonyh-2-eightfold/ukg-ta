@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" aria-labelledby="air-logo-title">
+  <title id="air-logo-title">AIR Logo</title>
+  <defs>
+    <linearGradient id="air-gradient" x1="0%" y1="100%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e84c6b" />
+      <stop offset="25%" stop-color="#c44d8a" />
+      <stop offset="45%" stop-color="#8b5cf6" />
+      <stop offset="65%" stop-color="#6366f1" />
+      <stop offset="85%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="air-gradient-alt" x1="20%" y1="100%" x2="80%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="15%" stop-color="#ec4899" />
+      <stop offset="35%" stop-color="#a855f7" />
+      <stop offset="55%" stop-color="#8b5cf6" />
+      <stop offset="75%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <!-- Stylized A / peak: outer triangle with inner inverted-V cutout -->
+  <path
+    fill-rule="evenodd"
+    fill="url(#air-gradient-alt)"
+    d="M 50 10 L 8 90 L 92 90 Z M 50 32 L 36 58 L 64 58 Z"
+  />
+</svg>

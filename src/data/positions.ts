@@ -1,0 +1,198 @@
+export interface Position {
+  id: string
+  title: string
+  positionId: string
+  location: string
+  status: 'Open' | 'Draft'
+  daysOpen: number
+  health: number
+  matchScore: number // Out of 5
+  recruitmentFunnel?: {
+    stage1: number
+    stage2: number
+    stage3: number
+    additional: number
+  }
+  priority?: boolean
+  needsCalibration?: boolean
+}
+
+export const positions: Position[] = [
+  {
+    id: '1',
+    title: 'Enterprise Account Executive',
+    positionId: '25213645',
+    location: 'San Jose, CA',
+    status: 'Open',
+    daysOpen: 23,
+    health: 92,
+    matchScore: 4, // Out of 5
+    recruitmentFunnel: { stage1: 80, stage2: 18, stage3: 5, additional: 2 },
+    priority: true,
+  },
+  {
+    id: '2',
+    title: 'Sales Development Representative (SDR)',
+    positionId: '25213265',
+    location: 'Denver, CO',
+    status: 'Open',
+    daysOpen: 7,
+    health: 84,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 20, stage2: 15, stage3: 3, additional: 1 },
+  },
+  {
+    id: '3',
+    title: 'Sales Development Representative (SDR)',
+    positionId: '25213458',
+    location: 'San Jose, CA',
+    status: 'Draft',
+    daysOpen: 18,
+    health: 25,
+    matchScore: 2,
+    recruitmentFunnel: { stage1: 10, stage2: 5, stage3: 0, additional: 0 },
+  },
+  {
+    id: '4',
+    title: 'Solutions Consultant',
+    positionId: '25213265',
+    location: 'Denver, CO',
+    status: 'Open',
+    daysOpen: 5,
+    health: 76,
+    matchScore: 5,
+    recruitmentFunnel: { stage1: 30, stage2: 22, stage3: 8, additional: 3 },
+  },
+  {
+    id: '5',
+    title: 'Solutions Consultant',
+    positionId: '15213458',
+    location: 'New York, NY',
+    status: 'Open',
+    daysOpen: 42,
+    health: 32,
+    matchScore: 1,
+    recruitmentFunnel: { stage1: 8, stage2: 3, stage3: 1, additional: 0 },
+  },
+  {
+    id: '6',
+    title: 'Partnerships Manager',
+    positionId: '15062345',
+    location: 'Bangalore, India',
+    status: 'Open',
+    daysOpen: 31,
+    health: 76,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 22, stage2: 16, stage3: 4, additional: 1 },
+  },
+  {
+    id: '7',
+    title: 'Senior Software Engineer',
+    positionId: '25214001',
+    location: 'San Jose, CA',
+    status: 'Open',
+    daysOpen: 15,
+    health: 88,
+    matchScore: 5,
+    recruitmentFunnel: { stage1: 28, stage2: 20, stage3: 7, additional: 2 },
+  },
+  {
+    id: '8',
+    title: 'Product Manager',
+    positionId: '25214002',
+    location: 'Denver, CO',
+    status: 'Open',
+    daysOpen: 10,
+    health: 90,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 24, stage2: 18, stage3: 6, additional: 1 },
+  },
+  {
+    id: '9',
+    title: 'Marketing Director',
+    positionId: '25214003',
+    location: 'New York, NY',
+    status: 'Open',
+    daysOpen: 5,
+    health: 85,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 26, stage2: 19, stage3: 5, additional: 2 },
+  },
+  {
+    id: '10',
+    title: 'Customer Success Manager',
+    positionId: '25214004',
+    location: 'San Jose, CA',
+    status: 'Open',
+    daysOpen: 12,
+    health: 78,
+    matchScore: 3,
+    recruitmentFunnel: { stage1: 18, stage2: 12, stage3: 4, additional: 1 },
+  },
+  {
+    id: '11',
+    title: 'Data Analyst',
+    positionId: '25214005',
+    location: 'Denver, CO',
+    status: 'Open',
+    daysOpen: 8,
+    health: 82,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 21, stage2: 15, stage3: 5, additional: 1 },
+  },
+  {
+    id: '12',
+    title: 'UX Designer',
+    positionId: '25214006',
+    location: 'New York, NY',
+    status: 'Open',
+    daysOpen: 20,
+    health: 75,
+    matchScore: 3,
+    recruitmentFunnel: { stage1: 16, stage2: 11, stage3: 3, additional: 0 },
+  },
+  {
+    id: '13',
+    title: 'DevOps Engineer',
+    positionId: '25214007',
+    location: 'San Jose, CA',
+    status: 'Open',
+    daysOpen: 14,
+    health: 80,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 19, stage2: 14, stage3: 4, additional: 1 },
+  },
+  {
+    id: '14',
+    title: 'Business Development Representative',
+    positionId: '25214008',
+    location: 'Denver, CO',
+    status: 'Open',
+    daysOpen: 9,
+    health: 87,
+    matchScore: 5,
+    recruitmentFunnel: { stage1: 23, stage2: 17, stage3: 6, additional: 2 },
+  },
+  {
+    id: '15',
+    title: 'Financial Analyst',
+    positionId: '25214009',
+    location: 'New York, NY',
+    status: 'Open',
+    daysOpen: 11,
+    health: 79,
+    matchScore: 3,
+    recruitmentFunnel: { stage1: 17, stage2: 12, stage3: 3, additional: 1 },
+  },
+  {
+    id: '16',
+    title: 'HR Business Partner',
+    positionId: '25214010',
+    location: 'San Jose, CA',
+    status: 'Open',
+    daysOpen: 6,
+    health: 83,
+    matchScore: 4,
+    recruitmentFunnel: { stage1: 20, stage2: 14, stage3: 5, additional: 1 },
+  },
+]

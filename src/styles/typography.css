@@ -1,0 +1,530 @@
+/* Ignite DLS Typography System - Complete Text Styles */
+
+/* Base Font Family */
+:root {
+  --font-dm-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-monospace: 'Courier New', Courier, monospace;
+}
+
+/* ============================================
+   DISPLAY STYLES
+   Used for hero content and large callouts
+   ============================================ */
+
+.display-lg {
+  font-family: var(--font-dm-sans) !important;
+  font-size: 4.5rem !important; /* 72px */
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.display-md {
+  font-family: var(--font-dm-sans);
+  font-size: 2.5625rem; /* 41px */
+  font-weight: 600;
+  font-style: normal;
+  line-height: 48px;
+  letter-spacing: -0.25px;
+}
+
+.display-sm {
+  font-family: var(--font-dm-sans);
+  font-size: 3rem; /* 48px */
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.display-xs {
+  font-family: var(--font-dm-sans);
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.display-2xs {
+  font-family: var(--font-dm-sans);
+  font-size: 1.875rem; /* 30px */
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+/* ============================================
+   HEADING STYLES
+   Used for content sub-sections
+   ============================================ */
+
+.heading-lg {
+  font-family: var(--font-dm-sans);
+  font-size: 1.625rem; /* 26px */
+  font-weight: 600;
+  font-style: normal;
+  line-height: 31px;
+  letter-spacing: -0.9px;
+}
+
+.heading-md {
+  font-family: var(--font-dm-sans);
+  font-size: 1.5rem; /* 24px */
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.heading-sm {
+  font-family: var(--font-dm-sans);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+}
+
+.heading-xs {
+  font-family: var(--font-dm-sans);
+  font-size: 1.125rem; /* 18px */
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.heading-2xs {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.heading-3xs {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+/* Subheadings */
+.subheading-lg {
+  font-family: var(--font-dm-sans);
+  font-size: 1.5rem; /* 24px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.subheading-md {
+  font-family: var(--font-dm-sans);
+  font-size: 1.125rem; /* 18px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.subheading-sm {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.heading-box {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.heading-tab {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+/* ============================================
+   COPY (BODY) STYLES
+   Used for conversational text and page content
+   Max-width: 600px (37.5rem)
+   ============================================ */
+
+.body-normal,
+.copy-md {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  font-style: normal;
+  line-height: 24px; /* 150% of font size */
+  letter-spacing: 0.15px;
+  max-width: 600px; /* 37.5rem */
+}
+
+.body-small,
+.copy-sm {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  max-width: 600px;
+}
+
+.copy-sm-bold {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  max-width: 600px;
+}
+
+.body-xs,
+.copy-xs {
+  font-family: var(--font-dm-sans);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  max-width: 600px;
+}
+
+/* Monospaced Copy */
+.copy-md-mono {
+  font-family: var(--font-monospace);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.copy-sm-mono {
+  font-family: var(--font-monospace);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.copy-xs-mono {
+  font-family: var(--font-monospace);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* ============================================
+   DATA STYLES
+   Used for non-conversational snippets
+   Tighter line-height ratio
+   ============================================ */
+
+/* Data Normal - High Emphasis */
+.data-normal-high {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+/* Data Normal - Mid Emphasis */
+.data-normal-mid {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-gray-600);
+}
+
+/* Data Normal - Low Emphasis */
+.data-normal-low {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-gray-500);
+}
+
+/* Data Normal - Disabled */
+.data-normal-disabled {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-gray-400);
+  opacity: 0.6;
+}
+
+/* Data Small - High Emphasis */
+.data-small-high {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+/* Data Small - Mid Emphasis */
+.data-small-mid {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--color-gray-600);
+}
+
+/* Data Small - Low Emphasis */
+.data-small-low {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--color-gray-500);
+}
+
+.data-small-condensed-low {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--color-gray-500);
+}
+
+/* Data Extra Small - High Emphasis */
+.data-xs-high {
+  font-family: var(--font-dm-sans);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+/* Data Extra Small - Mid Emphasis */
+.data-xs-mid {
+  font-family: var(--font-dm-sans);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--color-gray-600);
+}
+
+/* Data Extra Small - Low Emphasis */
+.data-xs-low {
+  font-family: var(--font-dm-sans);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--color-gray-500);
+}
+
+/* ============================================
+   BUTTON STYLES
+   ============================================ */
+
+.button-lg-enabled {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  letter-spacing: -0.9px;
+  line-height: 18px;
+}
+
+.button-lg-disabled {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  letter-spacing: -0.9px;
+  line-height: 18px;
+  opacity: 0.5;
+}
+
+/* ============================================
+   FORM STYLES
+   ============================================ */
+
+.form-md-enabled {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.form-md-mono-enabled {
+  font-family: var(--font-monospace);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.form-md-mono-disabled {
+  font-family: var(--font-monospace);
+  font-size: 1rem; /* 16px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  opacity: 0.5;
+  color: var(--color-gray-400);
+}
+
+.form-sm-mono-enabled {
+  font-family: var(--font-monospace);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.form-sm-mono-disabled {
+  font-family: var(--font-monospace);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  opacity: 0.5;
+  color: var(--color-gray-400);
+}
+
+/* ============================================
+   NAVIGATION STYLES
+   ============================================ */
+
+.navigation-disabled {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  opacity: 0.5;
+  color: var(--color-gray-400);
+}
+
+.navigation-parent-disabled {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  opacity: 0.5;
+  color: var(--color-gray-400);
+}
+
+/* ============================================
+   AVATAR STYLES
+   ============================================ */
+
+.avatar-lg {
+  font-family: var(--font-dm-sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.avatar-sm {
+  font-family: var(--font-dm-sans);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+/* ============================================
+   MONOSPACED STYLES
+   Used for code display (no max-width)
+   ============================================ */
+
+.monospaced {
+  font-family: var(--font-monospace);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* ============================================
+   HYPERLINK STYLES
+   Can be applied to any size of body copy or data
+   ============================================ */
+
+.link {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: var(--color-link-hover);
+}
+
+.link:focus {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.link:active {
+  color: var(--color-link-active);
+}
+
+.link:visited {
+  color: var(--color-link-visited);
+}
+
+/* Link variants for different text sizes */
+.link-body-normal {
+  @apply link;
+  font-size: 1rem;
+}
+
+.link-body-small {
+  @apply link;
+  font-size: 0.875rem;
+}
+
+.link-data-normal {
+  @apply link;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.link-data-small {
+  @apply link;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.link-copy-md {
+  @apply link;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.link-copy-sm {
+  @apply link;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.link-copy-xs {
+  @apply link;
+  font-size: 0.75rem;
+  font-weight: 400;
+}

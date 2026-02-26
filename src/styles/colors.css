@@ -1,0 +1,140 @@
+/* Ignite DLS Color System - CSS Variables */
+
+:root {
+  /* Shadcn primary (light mode) */
+  --primary: #13352C;
+  --primary-hover: #0f2922;
+  --primary-muted: rgba(19, 53, 44, 0.1);
+  /* Shadcn secondary (buttons, etc.) */
+  --secondary: #78CFB8;
+  /* Primary Colors */
+  --color-primary-blue: #0D6D9E;
+  --color-primary-blue-hover: #0A5A7A;
+  --color-primary-blue-active: #084A62;
+  --color-primary-blue-light: #2F86BF;
+  --color-primary-green: #13A85A;
+  --color-primary-dark: #0F3528;
+  --color-primary-dark-light: #13352C;
+  
+  /* Neutral Grays */
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+  
+  /* Semantic Colors */
+  --color-success: #13A85A;
+  --color-success-light: #D1FAE5;
+  --color-success-dark: #059669;
+  
+  --color-warning: #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-warning-dark: #D97706;
+  
+  --color-error: #EF4444;
+  --color-error-light: #FEE2E2;
+  --color-error-dark: #DC2626;
+  
+  --color-info: #0D6D9E;
+  --color-info-light: #DBEAFE;
+  --color-info-dark: #084A62;
+  
+  /* Background Colors */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F5F7FA;
+  --color-bg-tertiary: #F9FAFB;
+  --color-bg-dark: #0F3528;
+  
+  /* Text Colors */
+  --color-text-primary: #111827;
+  --color-text-secondary: #4B5563;
+  --color-text-tertiary: #6B7280;
+  --color-text-disabled: #9CA3AF;
+  --color-text-inverse: #FFFFFF;
+  
+  /* Border Colors */
+  --color-border-light: #E5E7EB;
+  --color-border-medium: #D1D5DB;
+  --color-border-dark: #9CA3AF;
+  
+  /* Link Colors */
+  --color-link: #0D6D9E;
+  --color-link-hover: #0A5A7A;
+  --color-link-active: #084A62;
+  --color-link-visited: #6B46C1;
+  
+  /* Focus/Active States */
+  --color-focus-ring: #2F86BF;
+  --color-focus-ring-offset: #FFFFFF;
+  
+  /* Status Colors */
+  --color-status-open: #13A85A;
+  --color-status-open-bg: #D1FAE5;
+  --color-status-draft: #F59E0B;
+  --color-status-draft-bg: #FEF3C7;
+  --color-status-closed: #6B7280;
+  --color-status-closed-bg: #F3F4F6;
+  
+  /* Purple (for visited links, accents) */
+  --color-purple-50: #F5F3FF;
+  --color-purple-100: #EDE9FE;
+  --color-purple-200: #DDD6FE;
+  --color-purple-300: #C4B5FD;
+  --color-purple-400: #A78BFA;
+  --color-purple-500: #8B5CF6;
+  --color-purple-600: #6B46C1;
+  --color-purple-700: #5B21B6;
+  --color-purple-800: #4C1D95;
+  --color-purple-900: #3B1A6B;
+
+  /* Ignite DLS – Badge (.Non-interactive badge, node 2353-90212) */
+  --badge-charcoal: #4F4F4F;
+  --badge-charcoalLight: #E3E3E3;
+  --badge-success: #19856B;
+  --badge-successLight: #D9EDE6;
+  --badge-warning: #AD6200;
+  --badge-warningLight: #F3DCBD;
+  --badge-important: #E80D24;
+  --badge-importantLight: #FFE3E7;
+  --badge-info: #4766FF;
+  --badge-infoLight: #DBE2FF;
+  --badge-aqua: #167F92;
+  --badge-aquaLight: #B4EAF3;
+  --badge-green: #40851E;
+  --badge-greenLight: #DAF4CD;
+  --badge-yellow: #8F6F00;
+  --badge-yellowLight: #FFE68F;
+  --badge-fuchsia: #CF26B8;
+  --badge-fuchsiaLight: #FCCFF6;
+  --badge-purple: #A14CE1;
+  --badge-purpleLight: #EDDCF9;
+
+  /* Ignite DLS – Chip (node 2743-82353) */
+  --chip-bg-enabled: rgba(0, 0, 0, 0.08);
+  --chip-bg-hover: rgba(0, 0, 0, 0.13);
+  --chip-surface-dark: #4A4A4A;
+  --chip-surface-darkDarker: #323232;
+}
+
+/* Dark Mode Support (for future use) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #78CFB8;
+    --primary-hover: #8fd9c4;
+    --primary-muted: rgba(120, 207, 184, 0.1);
+    --color-bg-primary: #111827;
+    --color-bg-secondary: #1F2937;
+    --color-bg-tertiary: #374151;
+    --color-text-primary: #F9FAFB;
+    --color-text-secondary: #D1D5DB;
+    --color-text-tertiary: #9CA3AF;
+    --color-border-light: #374151;
+    --color-border-medium: #4B5563;
+  }
+}
