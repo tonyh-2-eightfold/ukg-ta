@@ -1,5 +1,7 @@
 @import './styles/colors.css';
 @import './styles/typography.css';
+@import '@tonyh-2-eightfold/ef-design-system/styles';
+@import './styles/ds-tokens.css';
 
 @tailwind base;
 @tailwind components;
@@ -10,18 +12,16 @@
     @apply font-sans antialiased;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
-  /* 50px corner radius for action buttons — exclude combobox (select triggers) so they use 6px like inputs */
-  button:not([role="combobox"]) {
+  /* App content only: 50px pill buttons and 6px inputs (navbar stays 100% DS-styled) */
+  .app-content button:not([role="combobox"]) {
     border-radius: 50px !important;
   }
-  /* Select triggers (Radix combobox) use 6px to match inputs */
-  button[role="combobox"] {
+  .app-content button[role="combobox"] {
     border-radius: 6px !important;
   }
-  /* 6px corner radius for all inputs, selects, and textareas */
-  input:not([type="range"]),
-  select,
-  textarea {
+  .app-content input:not([type="range"]),
+  .app-content select,
+  .app-content textarea {
     border-radius: 6px !important;
   }
 }

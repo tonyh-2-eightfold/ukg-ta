@@ -1,57 +1,47 @@
-import * as React from "react"
-import { cva, type VariantProps } from "class-variance-authority"
+import * as React from 'react'
+import { Button as DSButton } from '@tonyh-2-eightfold/ef-design-system'
+import { cn } from '@/lib/utils'
 
-import { cn } from "@/lib/utils"
+type DSVariant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'orange'
 
-const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-1.5 rounded-[50px] text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-950 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
-  {
-    variants: {
-      variant: {
-        default:
-          "bg-gray-900 text-gray-50 shadow hover:bg-gray-900/90",
-        destructive:
-          "bg-red-500 text-gray-50 shadow-sm hover:bg-red-500/90",
-        outline:
-          "border border-gray-200 bg-white shadow-sm hover:bg-gray-100 hover:text-gray-900",
-        secondary:
-          "bg-[#78CFB8]/20 text-gray-900 shadow-sm hover:bg-[#78CFB8]/30",
-        ghost: "hover:bg-gray-100 hover:text-gray-900",
-        link: "text-gray-900 underline-offset-4 hover:underline",
-        primary:
-          "bg-gray-900 text-gray-50 shadow hover:bg-gray-900/90",
-        primaryOutline:
-          "border border-[var(--primary)] text-[var(--primary)] bg-white hover:bg-[var(--primary-muted)]",
-      },
-      size: {
-        default: "h-10 px-4 py-2",
-        sm: "h-9 px-3",
-        lg: "h-12 px-8",
-        icon: "h-10 w-10",
-      },
-    },
-    defaultVariants: {
-      variant: "default",
-      size: "default",
-    },
-  }
-)
+const variantMap: Record<string, DSVariant> = {
+  primary: 'primary',
+  default: 'primary',
+  secondary: 'secondary',
+  primaryOutline: 'outline',
+  outline: 'outline',
+  ghost: 'ghost',
+  link: 'ghost',
+  destructive: 'orange',
+}
+
+const sizeClasses: Record<string, string> = {
+  default: 'h-10 px-4',
+  sm: 'h-9 px-3',
+  lg: 'h-12 px-8',
+  icon: 'h-10 w-10 p-0',
+}
 
 export interface ButtonProps
-  extends React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {}
+  extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'link' | 'primaryOutline' | 'destructive' | 'default'
+  size?: 'default' | 'sm' | 'lg' | 'icon'
+}
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, ...props }, ref) => {
+  ({ className, variant = 'default', size = 'default', ...props }) => {
+    const dsVariant = variantMap[variant] ?? 'primary'
+    const sizeClass = sizeClasses[size] ?? ''
+
     return (
-      <button
-        className={cn(buttonVariants({ variant, size, className }))}
-        ref={ref}
+      <DSButton
+        variant={dsVariant}
+        className={cn(sizeClass, variant === 'link' && 'underline-offset-4 hover:underline', className)}
         {...props}
       />
     )
   }
 )
-Button.displayName = "Button"
+Button.displayName = 'Button'
 
-export { Button, buttonVariants }
+export { Button }

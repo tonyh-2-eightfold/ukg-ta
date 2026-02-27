@@ -1,0 +1,27 @@
+/* ef-design-system token overrides - map DS variables to ukg-ta typography/colors */
+:root {
+  /* Typography - map to DM Sans equivalents */
+  --font-family: var(--font-dm-sans);
+  --typography-button1: 600 16px/1.2 var(--font-dm-sans);
+  --typography-button2: 600 14px/1.35 var(--font-dm-sans);
+  --typography-button3: 600 14px/1.35 var(--font-dm-sans);
+  --typography-body2: 500 16px/1.5 var(--font-dm-sans);
+  --typography-body3: 400 14px/1.5 var(--font-dm-sans);
+  --typography-header5: 600 18px/1.4 var(--font-dm-sans);
+  --typography-caption-semibold: 600 12px/1.4 var(--font-dm-sans);
+  --typography-caption-medium: 500 12px/1.4 var(--font-dm-sans);
+
+  /* Element card tokens */
+  --element-card-bg: #ffffff;
+  --element-card-text-color: #1a212e;
+  --element-card-icon-bg: #f6f7f8;
+  --element-card-icon-color: #146da6;
+
+  /* Pill/card color tokens */
+  --color-background2-orange: #fcecdd;
+  --color-primary-orange: #723a0b;
+  --color-background2-blue-green: #b0f3fe;
+  --color-primary-blue-green: #025966;
+  --color-background3-blue-green: #e6f9fc;
+  --color-background3-orange: #fcecdd;
+}

@@ -293,7 +293,7 @@ const RequisitionFormPage = ({ onBack, onChangeTemplate, onStepperReady, onEditA
             {/* Job Details Section */}
             <div 
               id="job-details"
-              ref={(el) => (sectionRefs.current['job-details'] = el)}
+              ref={(el) => { sectionRefs.current['job-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
                 {/* Header */}
@@ -545,7 +545,7 @@ const RequisitionFormPage = ({ onBack, onChangeTemplate, onStepperReady, onEditA
             {/* Recruiting Details Section */}
             <div 
               id="recruiting-details"
-              ref={(el) => (sectionRefs.current['recruiting-details'] = el)}
+              ref={(el) => { sectionRefs.current['recruiting-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
                 {/* Header */}
@@ -578,7 +578,7 @@ const RequisitionFormPage = ({ onBack, onChangeTemplate, onStepperReady, onEditA
             {/* Organization Details Section */}
             <div 
               id="organization-details"
-              ref={(el) => (sectionRefs.current['organization-details'] = el)}
+              ref={(el) => { sectionRefs.current['organization-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
                 {/* Header */}

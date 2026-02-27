@@ -243,7 +243,7 @@ const OfferFormPage = ({
             {/* Candidate Details Section */}
             <div
               id="candidate-details"
-              ref={(el) => (sectionRefs.current['candidate-details'] = el)}
+              ref={(el) => { sectionRefs.current['candidate-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
               <div className="border-b border-gray-200 p-6">
@@ -342,7 +342,7 @@ const OfferFormPage = ({
             {/* Job Details Section */}
             <div
               id="job-details"
-              ref={(el) => (sectionRefs.current['job-details'] = el)}
+              ref={(el) => { sectionRefs.current['job-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
               <div className="border-b border-gray-200 p-6">
@@ -440,7 +440,7 @@ const OfferFormPage = ({
             {/* Recruiting Details Section */}
             <div
               id="recruiting-details"
-              ref={(el) => (sectionRefs.current['recruiting-details'] = el)}
+              ref={(el) => { sectionRefs.current['recruiting-details'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
               <div className="border-b border-gray-200 p-6">
@@ -558,7 +558,7 @@ const OfferFormPage = ({
             {/* Compensation Section */}
             <div
               id="compensation"
-              ref={(el) => (sectionRefs.current['compensation'] = el)}
+              ref={(el) => { sectionRefs.current['compensation'] = el }}
               className="bg-white rounded-lg border border-gray-200 scroll-mt-24"
             >
               <div className="border-b border-gray-200 p-6">

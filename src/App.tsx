@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import type React from 'react'
 import { Plus, Trash2 } from 'lucide-react'
-import TopNavigation from './components/TopNavigation'
 import Header from './components/Header'
 import Tabs from './components/Tabs'
 import StatusBar from './components/StatusBar'
@@ -198,18 +197,6 @@ function App() {
     setActiveTab('overview')
   }
 
-  const handleNavigateToOverview = () => {
-    navigate('/')
-    setShowCreatePosition(false)
-    setCreateMethod(null)
-    setSelectedTemplateId(null)
-    setSelectedTemplateTitle(null)
-    setShowPositionPipeline(false)
-    setSelectedPositionId(null)
-    setPipelineActiveTab('overview')
-    setActiveTab('overview')
-  }
-
   const handleAddPosition = (positionData: Partial<Position>) => {
     const newId = String(Math.max(...positions.map(p => parseInt(p.id)), 0) + 1)
     const newPosition: Position = {
@@ -236,7 +223,6 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <TopNavigation onLogoClick={handleNavigateToOverview} />
       {showCalibrationPage && (showPipelineFromUrl || showPositionPipeline) && !showCreatePosition ? (() => {
         const selectedPosition = positionFromUrl ?? (selectedPositionId ? positions.find(p => p.id === selectedPositionId) : null)
         return (

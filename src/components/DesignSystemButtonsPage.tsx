@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Plus, ChevronRight } from 'lucide-react'
 import { Button } from './ui/button'
+import { Button as DSButton } from '@tonyh-2-eightfold/ef-design-system'
 
 const variants = [
   'default',
@@ -24,6 +25,19 @@ export default function DesignSystemButtonsPage() {
         </nav>
         <h1 className="text-3xl font-bold text-gray-900 mb-2">Button component</h1>
         <p className="text-gray-600 mb-10">All variants and sizes use the shadcn/Tailwind Button (ui/button).</p>
+
+        {/* DS Button (ef-design-system) */}
+        <section className="mb-12">
+          <h2 className="text-xl font-semibold text-gray-900 mb-4">ef-design-system Button</h2>
+          <div className="bg-white rounded-lg border border-gray-200 p-6">
+            <div className="flex flex-wrap gap-4">
+              <DSButton variant="primary">Primary</DSButton>
+              <DSButton variant="secondary">Secondary</DSButton>
+              <DSButton variant="outline">Outline</DSButton>
+              <DSButton variant="ghost">Ghost</DSButton>
+            </div>
+          </div>
+        </section>
 
         {/* Variants */}
         <section className="mb-12">
